@@ -1,5 +1,5 @@
 REPORTE DE AUDITORÍA - LIMPIEZA Y PREPROCESAMIENTO DE DATOS
-Fecha y hora de ejecución: 2026-12-19T11:25:32.326193
+Fecha y hora de ejecución: 2026-12-20T11:32:51.263065
 ======================================================================
 ESTADO INICIAL (antes de limpiar)
   Registros iniciales: 41
